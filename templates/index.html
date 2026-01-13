@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calorie Burn Tracker</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+    <h1>🔥 Calorie Burn Tracker</h1>
+
+    <form action="/predict" method="post">
+        <input type="number" name="age" placeholder="Age" required>
+        <input type="number" name="weight" placeholder="Weight (kg)" required>
+        <input type="number" name="height" placeholder="Height (cm)" required>
+        <input type="number" name="duration" placeholder="Workout Duration (min)" required>
+        <input type="number" name="heart_rate" placeholder="Heart Rate" required>
+        <button type="submit">Calculate</button>
+    </form>
+</div>
+</body>
+</html>

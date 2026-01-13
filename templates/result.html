@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+    <h1>📊 Result</h1>
+    <p><strong>Calories Burned:</strong> {{ calories }} kcal</p>
+    <p><strong>BMI:</strong> {{ bmi }}</p>
+
+    {% if bmi < 18.5 %}
+        <p class="info">You are Underweight</p>
+    {% elif bmi < 25 %}
+        <p class="success">You are Healthy</p>
+    {% else %}
+        <p class="danger">You are Overweight</p>
+    {% endif %}
+
+    <a href="/">← Go Back</a>
+</div>
+</body>
+</html>
